@@ -5,10 +5,11 @@ tmp_dir = "tmp"
 [build]
   args_bin = []
   bin = "./tmp/main.exe"
-  # **FIX:** Explicitly set the OS and Architecture for the build
+  # Command for Windows, forcing a 64-bit build with CGo enabled
   cmd = "cmd /c \"set CGO_ENABLED=1&& set GOOS=windows&& set GOARCH=amd64&& go build -o ./tmp/main.exe ./cmd/api\""
   delay = 1000
-  exclude_dir = ["assets", "tmp", "vendor", "testdata"]
+  # Exclude the .git folder to prevent unnecessary log messages
+  exclude_dir = ["assets", "tmp", "vendor", "testdata", ".git"]
   exclude_file = []
   exclude_regex = ["_test.go"]
   exclude_unchanged = false
