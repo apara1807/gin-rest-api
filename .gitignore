@@ -1,0 +1,18 @@
+# Binaries for programs and plugins
+*.exe
+*.dll
+
+# Test binary, build artifacts
+/tmp
+/vendor
+
+# Databases
+*.db
+*.db-journal
+
+# IDE and editor files
+.vscode/
+*.idea/
+
+# Environment variables
+.env
